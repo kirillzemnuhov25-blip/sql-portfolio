@@ -16,3 +16,6 @@
 4. Поиск пациентов только у терапевта (`EXISTS` / `NOT EXISTS`)
 5. Процент от максимума (`MAX` + `ROUND`)
 6. «Дашборд Power BI: анализ ДТП по тяжести и погодным условиям (скриншот: dashboard_preview.png). Данные: MySQL (таблица accidents)»
+![Дашборд Power BI](dashboard.png)
+## Проекты
+- [Анализ ДТП в Power BI (скриншот + .pbix)](./dashboard.png)
